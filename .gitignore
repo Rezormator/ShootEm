@@ -1,0 +1,24 @@
+# Unreal: generated, rebuilt automatically
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/*/Binaries/
+/Plugins/*/Intermediate/
+
+# Wwise plug-ins (5.5 GB): install with Audiokinetic Launcher, see README
+/Plugins/Wwise*/
+
+# Wwise project: caches and per-user files
+/ShootEm_WwiseProject/.cache/
+/ShootEm_WwiseProject/*.validationcache
+/ShootEm_WwiseProject/*.wsettings
+
+# IDE
+.vs/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.user
