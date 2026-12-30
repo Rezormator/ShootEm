@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{C4EFA0F9-187F-4954-A2D7-94F96B829AD7}" SchemaVersion="139">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{C4EFA0F9-187F-4954-A2D7-94F96B829AD7}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{C4EFA0F9-187F-4954-A2D7-94F96B829AD7}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Rifle_Fire" ID="{D99B7780-73FA-4BEC-A4C7-043A4EF1554E}">
+					<ChildrenList>
+						<Action Name="" ID="{53A6E87C-B435-4097-BFE7-FAF5F64BA0E4}" ShortID="90720120">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Rifle_Fire" ID="{EB2F1829-A73B-487A-863C-5D656B09B06A}" WorkUnitID="{5385EAE0-5168-49A7-BBAE-7557ADFD0CB5}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Target_Hit" ID="{15CCD713-5F5E-40CE-BDF0-A3EF03588FC4}">
+					<ChildrenList>
+						<Action Name="" ID="{69294CB3-8A63-4FF4-AA44-B6BA24A9B742}" ShortID="491827846">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Target_Hit" ID="{A99E92BF-72B8-49EB-87C0-DC81F804D525}" WorkUnitID="{5385EAE0-5168-49A7-BBAE-7557ADFD0CB5}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

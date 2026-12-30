@@ -1,6 +1,147 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{5385EAE0-5168-49A7-BBAE-7557ADFD0CB5}" SchemaVersion="139">
 	<Containers>
-		<WorkUnit Name="Default Work Unit" ID="{5385EAE0-5168-49A7-BBAE-7557ADFD0CB5}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{5385EAE0-5168-49A7-BBAE-7557ADFD0CB5}" PersistMode="Standalone">
+			<ChildrenList>
+				<RandomSequenceContainer Name="Rifle_Fire" ID="{EB2F1829-A73B-487A-863C-5D656B09B06A}" ShortID="667998873">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ValueList>
+								<Value>-650</Value>
+							</ValueList>
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{7C46A8B8-C010-4906-9243-8D0BB2D78A64}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="100"/>
+											<Property Name="Min" Type="Real64" Value="-100"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-20</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{F5FBAC40-ED0B-4C19-9CDF-3D3E606528F3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D2FA1790-F4DF-415B-9105-E767C71DBE50}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Rifle_Fire_01" ID="{2BD5FB35-B4F8-41E7-870C-2184641EAC27}" ShortID="287233931">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{4463F088-7CF5-4C1C-9514-2A424B4FD4E3}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="100"/>
+													<Property Name="Min" Type="Real64" Value="-100"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{F5FBAC40-ED0B-4C19-9CDF-3D3E606528F3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D2FA1790-F4DF-415B-9105-E767C71DBE50}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Rifle_Fire_01" ID="{C19E6064-601E-4A3D-82A8-C1753F1150FB}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.03"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.01083"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.09"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.36883"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Rifle_Fire_01.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="595260378"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Rifle_Fire_01" ID="{C19E6064-601E-4A3D-82A8-C1753F1150FB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Target_Hit" ID="{A99E92BF-72B8-49EB-87C0-DC81F804D525}" ShortID="828992487">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{970258CB-9628-48F7-93BD-B568621228E6}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="200"/>
+											<Property Name="Min" Type="Real64" Value="-200"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-13</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{F5FBAC40-ED0B-4C19-9CDF-3D3E606528F3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D2FA1790-F4DF-415B-9105-E767C71DBE50}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Target_Hit_02" ID="{1D199B9C-87CC-4F29-A0B8-15BC73AE9890}" ShortID="520804592">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{F5FBAC40-ED0B-4C19-9CDF-3D3E606528F3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D2FA1790-F4DF-415B-9105-E767C71DBE50}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Target_Hit_02" ID="{6E52B437-EE72-44DB-A6C5-58402B77C590}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.127"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.34255"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Target_Hit_02.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1005667046"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Target_Hit_02" ID="{6E52B437-EE72-44DB-A6C5-58402B77C590}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+			</ChildrenList>
+		</WorkUnit>
 	</Containers>
 </WwiseDocument>
